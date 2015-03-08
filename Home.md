@@ -2,8 +2,8 @@ Welcome to the a5x86 wiki!
 
 * [Atom UEFI](https://docs.google.com/document/d/1xU6TkVlhi81Kj1Tm_D_Wjxe-RqAmbonv-Wje-t_RI9U/edit)
 
-* [Android 5 Building](https://docs.google.com/document/d/1BZd23YSTZjpYsalOnP60Sx8ecGZfP9YBr02Fa2LwlCY/edit)
+* [Android 5 Building Error](https://docs.google.com/document/d/1BZd23YSTZjpYsalOnP60Sx8ecGZfP9YBr02Fa2LwlCY/edit)
 
-* [Sharkscove 4.4r2 Booting](https://docs.google.com/document/d/1DYscvmHuR2hBRv8D46DIBRq0_gXYfh11pDSHfDy2WDo/edit)
+* [Sharkscove 4.4r2 Booting with UEFI](https://docs.google.com/document/d/1DYscvmHuR2hBRv8D46DIBRq0_gXYfh11pDSHfDy2WDo/edit)
 
 * [Android 5 Install](https://docs.google.com/document/d/1eDKTY-nMg0v0Q9B9SrZQp7eeeBvsepHi-Z-7ocrBE2M/edit)
