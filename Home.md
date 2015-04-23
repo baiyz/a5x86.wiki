@@ -15,3 +15,5 @@ Welcome to the a5x86 wiki!
 * [Busybox](http://proquest.safaribooksonline.com/9781783289851)
 
 * [Embedded Android](http://proquest.safaribooksonline.com/9781449327958?uicode=tamucollst)
+
+* [Antipattern](https://en.wikipedia.org/wiki/Anti-pattern)
