@@ -11,3 +11,7 @@ Welcome to the a5x86 wiki!
 * [Android 5 Install](https://docs.google.com/document/d/1eDKTY-nMg0v0Q9B9SrZQp7eeeBvsepHi-Z-7ocrBE2M/edit)
 
 * [Android on Intel](http://www.intel-software-academic-program.com/pages/courses#android)
+
+* [Busybox](http://proquest.safaribooksonline.com/9781783289851)
+
+* [Embedded Android](http://proquest.safaribooksonline.com/9781449327958?uicode=tamucollst)
