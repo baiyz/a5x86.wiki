@@ -17,3 +17,5 @@ Welcome to the a5x86 wiki!
 * [Embedded Android](http://proquest.safaribooksonline.com/9781449327958?uicode=tamucollst)
 
 * [Antipattern](https://en.wikipedia.org/wiki/Anti-pattern)
+
+* [USB OHCI UHCI EHCI XHCI](http://gajjarpremal.blogspot.com/2015/02/usb-host-controllers-ohci-uhci-and-ehci.html)
